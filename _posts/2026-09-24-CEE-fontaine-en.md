@@ -4,7 +4,7 @@ title: NEXT CERCLE D'EPISTEMOLOGIE ECONOMIQUE
 date: 2026-09-13
 ref: CEE-fontaine-2026-09-24
 lang: en
-anchor: true
+anchor: false
 ---
 
 
