@@ -4,7 +4,7 @@ title: NEXT CERCLE D'EPISTEMOLOGIE ECONOMIQUE
 date: 2026-11-30
 ref: CEE-postel-vinay-2026-12-10
 lang: en
-anchor: true
+anchor: false
 ---
 
 
