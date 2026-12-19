@@ -4,7 +4,7 @@ title: PROCHAIN CERCLE D'EPISTEMOLOGIE ECONOMIQUE
 date: 2026-11-30
 ref: CEE-postel-vinay-2026-12-10
 lang: fr
-anchor: true
+anchor: false
 ---
 
 <i class="fas fa-table"></i> Date : _10 décembre 2026_ à _18:00_ (MSE, salle du 6ème étage)
